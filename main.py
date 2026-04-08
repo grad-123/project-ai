@@ -1,0 +1,1 @@
+print("Mini RAG project started 🚀")
